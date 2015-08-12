@@ -9,7 +9,7 @@
 ## Automatic Update
 
 ### Introduction
-Around the web there are currently two GT addon versions, one from [Add-ons Mozilla] Org(https://addons.mozilla.org/en-US/firefox/addon/gladiatus-tools/) MO and the other one from Google Code (the same one existing at my blog). Each version has its own automatic update mechanism, and here you will understand why.
+Around the web there are currently two GT addon versions, one from [Add-ons Mozilla Org](https://addons.mozilla.org/en-US/firefox/addon/gladiatus-tools/) MO and the other one from Google Code (the same one existing at my blog). Each version has its own automatic update mechanism, and here you will understand why.
 
 ### Details
 AMO is a very prolific community, and there you can find every Firefox addons you can desire. They provide a very good tools set for developers and they offer an automatic addons update also. When your Firefox needs to check updates for your installed addons, it usually contact the AMO site for that. On the other hand, AMO developers (and AMO volunteers) will check every addons update before publishing it, and sometimes the entire process takes weeks, or in the worst case months, to be completed.
